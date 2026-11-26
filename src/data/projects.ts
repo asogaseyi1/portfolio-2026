@@ -60,9 +60,8 @@ export const projects: Project[] = [
     tagline: 'HR management, simplified',
     description:
       'An HR tool for small teams that covers employee records, onboarding checklists, time-off requests and approvals in one dashboard.',
-    status: 'in-progress',
+    status: 'completed',
     stack: ['React', 'TypeScript', 'REST API', 'SQL'],
-    progressNote: 'Building the core employee and time-off workflows',
     links: [{ label: 'Code', href: gh('Synrgy'), kind: 'code' }],
     hue: 265,
   },
